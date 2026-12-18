@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Camlog | Camera reports for camera assistants</title>
+<meta name="description" content="Log shots, takes, lenses and filters on your phone. Works with no signal. Export the day report as a PDF.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:T;src:url(/fonts/TitilliumWeb-Bold.ttf);font-weight:700;font-display:swap}
+:root{--bg:#1d2736;--band:#243042;--ink:#eef1f5;--sub:#96a6be;--acc:#5b8fd9;--line:#34425a;--red:#e8372c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 18px/1.45 T,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(115deg,transparent 58%,var(--band) 58.1%,var(--band) 100%);z-index:-1;opacity:.7}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+header img{height:26px}header a{color:var(--sub);text-decoration:none;font-size:15px}
+.hero{padding:40px 0 64px;display:grid;gap:28px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.02;margin:0;letter-spacing:-.5px}
+.lead{color:var(--sub);font-size:clamp(18px,2.4vw,22px);max-width:34em;margin:0}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b{display:inline-block;padding:14px 22px;border-radius:4px;text-decoration:none;font-size:17px;min-height:48px}
+.b1{background:var(--acc);color:#0f1722}.b2{border:1.5px solid var(--line);color:var(--ink)}
+.b:active{transform:scale(.97)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,5vw,44px);margin:0 0 10px;line-height:1.08}
+.sec{display:grid;gap:36px;align-items:center}
+@media(min-width:800px){.sec{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1.2fr 1fr;align-items:center}}
+.ph{width:min(100%,300px);margin:0 auto;border-radius:40px;padding:10px;background:#0e121a;border:2px solid #46566f}
+.ph video,.ph iframe{display:block;width:100%;border:0;border-radius:30px;background:var(--bg)}
+.scr{width:100%;aspect-ratio:390/844;overflow:hidden;border-radius:30px;position:relative;background:var(--bg)}.scr iframe{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0}
+ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+ol li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px;color:var(--ink);font-size:17px}
+ol li:before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#0f1722;display:grid;place-items:center;font-size:15px}
+.note{color:var(--sub);font-size:14px;margin-top:16px}
+.cards{display:grid;gap:14px;margin-top:22px}@media(min-width:800px){.cards{grid-template-columns:repeat(3,1fr)}}
+.c{background:#222e42;border:1px solid var(--line);border-radius:8px;padding:20px}.c b{display:block;font-size:20px;margin-bottom:6px}.c span{color:var(--sub);font-size:16px}
+footer{padding:40px 0 60px;color:var(--sub);font-size:15px;border-top:1px solid var(--line)}footer a{color:var(--sub)}
+</style></head><body>
+<div class="w">
+<header><img src="/demo/wordmark.png" alt="Camlog"><a href="#try">Try it</a></header>
+<div class="hero"><div>
+<h1>Your camera report.<br>In your pocket.</h1>
+<p class="lead" style="margin:18px 0 26px">Log shots, takes, lenses and filters on set. It works with no signal. Export the day report as a PDF for post.</p>
+<div class="btns"><a class="b b1" href="#try">Try the real app</a><a class="b b2" href="#watch">Watch it work</a></div></div>
+<div class="ph" id="watch"><video src="/demo/tour.mp4" autoplay muted loop playsinline preload="auto" aria-label="Screen recording of Camlog logging a take"></video></div></div>
+
+<section><h2>Three taps. One take.</h2><p class="lead">Lens, T-stop, good. That is the whole job, with big keys and one thumb.</p>
+<div class="cards"><div class="c"><b>Works with no signal</b><span>Basement, desert or elevator. Everything is saved on your phone and syncs when you are back.</span></div>
+<div class="c"><b>A report you can send</b><span>Export the day report as a clean PDF, with your project logo, ready for the edit.</span></div>
+<div class="c"><b>Lens tables in seconds</b><span>T-stop, min focus and front diameter for the lenses in your case. Rehoused? Use your own numbers.</span></div></div></section>
+
+<section id="try"><div class="sec"><div><h2>Now you try.</h2><p class="lead">This is the real app, running in a sandbox. Nothing you do here is saved to any account.</p>
+<ol><li><span>Open <b>Example project</b>, then <b>Day 1</b>.</span></li><li><span>Scroll to the take. Tap <b>Lens</b>, type 35, tap <b>Done</b>.</span></li><li><span>Tap <b>T</b>, type 2.8, tap <b>Done</b>.</span></li><li><span>Tap <b>Good</b>. Take logged.</span></li></ol>
+<p class="note"><a href="/demo.html" style="color:var(--acc)" onclick="sessionStorage.clear();">Reset the sandbox</a></p></div>
+<div class="ph"><div class="scr" id="scr"><iframe id="app" title="Camlog sandbox" loading="lazy"></iframe></div></div></div></section>
+
+<footer>Coming soon to iPhone. Follow <b>@camlog.app</b> on Instagram. <a href="/privacidad.html">Privacy</a></footer>
+</div>
+<script>
+// Cada visita parte de datos de ejemplo; usa un almacenamiento aparte (?demo=1), así nunca toca datos reales.
+(async()=>{try{const s=await (await fetch('/demo/seed.json')).json();
+localStorage.setItem('partes-camara-v2-demo',s['partes-camara-v2']);localStorage.setItem('partes-camara-prefs-demo',s['partes-camara-prefs']);localStorage.removeItem('partes-camara-v2-demo-bak')}catch(e){}
+const f=document.getElementById('app'),sc=document.getElementById('scr');const fit=()=>{f.style.transform='scale('+(sc.clientWidth/390)+')'};fit();addEventListener('resize',fit);f.src='/?demo=1'})();
+</script></body></html>

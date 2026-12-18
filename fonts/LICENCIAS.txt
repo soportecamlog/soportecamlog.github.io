@@ -1,0 +1,17 @@
+Tipografías incluidas para las tablas de ópticas (licencia SIL Open Font License 1.1, uso libre):
+Michroma, Audiowide, Archivo Black, Barlow Condensed, Bebas Neue, Abril Fatface, Titillium Web, Russo One, Chakra Petch, Righteous, Staatliches, Anton — Google Fonts (github.com/google/fonts, carpeta ofl/).
+Se usan por su parecido de carácter con la rotulación de cada marca; no son las tipografías oficiales de las marcas.
+
+Añadidas (todas SIL Open Font License 1.1, Google Fonts, github.com/google/fonts/ofl/):
+Kanit Bold Italic (kanit), Poppins Bold (poppins), Lobster (lobster), Damion (damion), Marcellus (marcellus), Didact Gothic (didactgothic).
+Elegidas por parecido con la rotulación de cada marca; no son las tipografías oficiales. Ver marketing/logos-marcas/TIPOGRAFIAS.md.
+Pacifico (pacifico, Cooke) y Alfa Slab One (alfaslab, Zeiss) — SIL OFL 1.1, Google Fonts.
+
+Añadidas 2026-11-26 (rotulación real de ópticas, ver marketing/logos-marcas/TIPOGRAFIAS-REALES.md):
+SIL Open Font License 1.1, Google Fonts (github.com/google/fonts/ofl/): Quicksand (Quicksand-VF), Sacramento, Hind Light/Regular/Bold, Herr Von Muellerhoff, Saira Italic (Saira-Italic-VF), Jost (Jost-VF, Jost-Italic-VF), Cormorant Garamond Italic (CormorantGaramond-Italic-VF), Archivo (Archivo-VF).
+D-DIN y D-DIN Bold — Datto Inc., SIL Open Font License 1.1 (github.com/amcchord/datto-d-din).
+No son las tipografías oficiales de las marcas; son equivalentes libres de dibujo parecido.
+
+# Añadidas 2026-11-27 (TIPOGRAFIAS-REALES-2)
+Inter-Regular.ttf, Inter-Medium.ttf, Inter-SemiBold.ttf — SIL OFL 1.1, Copyright 2020 The Inter Project Authors (github.com/rsms/inter). Instancias estáticas (wght 400/500/600, opsz 14) generadas con fontTools desde Inter[opsz,wght].ttf de github.com/google/fonts/ofl/inter.
+BarlowCondensed-Medium.ttf, BarlowCondensed-MediumItalic.ttf — SIL OFL 1.1, Copyright 2017 The Barlow Project Authors (github.com/jpt/barlow). Origen: github.com/google/fonts/ofl/barlowcondensed.
